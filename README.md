@@ -1,1 +1,1 @@
-# AI-Faculty-recommendation-Sql-chatbot
+# Chatbot
